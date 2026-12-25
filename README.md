@@ -4,7 +4,7 @@ Windows uchun disk joyini tahlil qiluvchi va kesh/temp fayllarni xavfsiz tozalov
 
 ## Yuklab olish (Windows 10/11 · 64-bit)
 
-- **Eng so‘nggi o‘rnatuvchi (`v1.0.1`)**: [DiskMap-Setup-1.0.1.exe](https://github.com/codewithakbar/diskmap-releases/releases/latest/download/DiskMap-Setup-1.0.1.exe)
+- **Eng so‘nggi o‘rnatuvchi (`v1.0.2`)**: [DiskMap-Setup-1.0.2.exe](https://github.com/codewithakbar/diskmap-releases/releases/latest/download/DiskMap-Setup-1.0.2.exe)
 - **Barcha relizlar**: [GitHub Releases](https://github.com/codewithakbar/diskmap-releases/releases)
 
 ## Imkoniyatlar
